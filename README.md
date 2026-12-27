@@ -2,7 +2,7 @@
 
 Question: does a better demand forecast give better tariff decisions?
 
-Run: `pip install -r requirements.txt && python src/run.py`
+
 
 ## Data
 UrbanEV (Shenzhen), 247 zones, 19 Jun to 18 Jul 2022, averaged to hourly. Test = last 6 days.
