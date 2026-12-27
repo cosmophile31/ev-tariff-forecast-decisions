@@ -21,3 +21,5 @@ Gradient boosting has the lowest forecast error (MAE 0.0236 vs 0.0289 for persis
 - 6 test days, one split, no significance test or tuning.
 - No demand shifting between zones or hours; adjacency data unused.
 - ACN data and emissions are not included.
+
+####The rebuilt pipeline was developed with AI assistance.
